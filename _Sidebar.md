@@ -1,0 +1,8 @@
+- [Home](Home) · [Главная](Home-RU)
+- [Architecture](Architecture) · [Архитектура](Architecture-RU)
+- [Engineering Decisions](Engineering-Decisions) · [Инженерные решения](Engineering-Decisions-RU)
+- [Research](Research) · [Исследования](Research-RU)
+- [Experiments](Experiments) · [Эксперименты](Experiments-RU)
+- [Roadmap](Roadmap) · [Перспективы](Roadmap-RU)
+- [Glossary](Glossary) · [Терминология](Glossary-RU)
+- [History](History) · [История](History-RU)
